@@ -39,7 +39,7 @@
   },
   "devDependencies": {
     "@angular-devkit/build-angular": "~22.3.0",
-    "@angular/cli": "~21.1.4",
+    "@angular/cli": "~21.2.32",
     "@angular/compiler-cli": "~9.0.5",
     "@angular/language-service": "~9.0.5",
     "@migalons/angular-wdio-builder": "^1.0.2",
